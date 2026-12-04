@@ -1,5 +1,7 @@
 # Macro Intelligence Platform — Releases
 
+**Prefer not to install? Use it in your browser, nothing to install, 48 free hours, no card:** https://macrointelligenceplatform.com/download/
+
 Official installers for **Gold Macro Terminal** (Windows desktop).
 
 **Always start here: https://macrointelligenceplatform.com/download/**
